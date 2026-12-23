@@ -5,3 +5,9 @@ venv/
 .env
 *.pyc
 .DS_Store
+
+# Local experiment artifacts
+/models/*
+!/models/.gitkeep
+/results/*
+!/results/.gitkeep
